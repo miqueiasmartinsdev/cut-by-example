@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/brand/icon.png" width="128" height="128" alt="Cut by Example logo: a cream play symbol framed by two crop corners on a red tile">
+  <img src="docs/brand/icon.png" width="128" height="128" alt="Cut by Example logo: a cream play symbol framed by two crop corners on a rounded red tile">
 </p>
 
 <h1 align="center">Cut by Example</h1>
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/brand/cover.png" width="100%" alt="Cut by Example workflow: study references, plan the edit, and render the video">
+  <img src="docs/brand/cover.png" width="100%" alt="Technical illustration of a reference frame, editing timeline and output, with the three steps from study to render">
 </p>
 
 ## How it works
