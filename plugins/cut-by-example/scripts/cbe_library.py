@@ -108,6 +108,23 @@ def push_style(a):
     print('style', pj['name'], 'saved')
 
 
+def fit_upload(video, dur, workdir):
+    """Supabase Free caps each file at 50 MB. Above CBE_MAX_UPLOAD_MB, upload a 720p H.264 copy sized to fit."""
+    cap = float(E.get('CBE_MAX_UPLOAD_MB') or (48 if BACKEND == 'supabase' else 0))
+    if not cap or os.path.getsize(video) <= cap * 1e6:
+        return video
+    out = os.path.join(workdir, 'upload_proxy.mp4')
+    kbps = max(300, int(cap * 0.92 * 8000 / max(dur, 1)) - 96)  # leave room for 96k audio + container
+    import subprocess
+    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', video, '-vf', "scale='min(1280,iw)':-2",
+                    '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', f'{kbps}k', '-maxrate', f'{kbps}k', '-bufsize', f'{kbps * 2}k',
+                    '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', out], check=True)
+    print(f'video {os.path.getsize(video) / 1e6:.0f} MB > {cap:.0f} MB limit -> uploading copy of {os.path.getsize(out) / 1e6:.1f} MB')
+    if os.path.getsize(out) > cap * 1e6 and BACKEND == 'supabase':
+        sys.exit(f'Still above {cap:.0f} MB (video too long). Use --no-video, split it, or raise the bucket limit (Supabase Pro).')
+    return out
+
+
 def push_video(a):
     study = a.study; sh = json.load(open(os.path.join(study, 'shots.json'), encoding='utf-8'))
     vslug = slug(a.title or os.path.splitext(os.path.basename(a.video))[0]); vid = f'{a.style}/{vslug}'; base = vid
@@ -117,7 +134,8 @@ def push_video(a):
     row = {'id': vid, 'style_id': a.style, 'title': a.title or vslug, 'creator': a.creator, 'source_url': a.source_url,
            'duration_s': sh['info']['duration'], 'width': sh['info']['width'], 'height': sh['info']['height'], 'fps': sh['info']['fps'], 'stats': sh['stats'], 'measures': meas}
     if not a.no_video:
-        ext = os.path.splitext(a.video)[1].lower(); DB.put_file(f'{base}/video{ext}', a.video); row['video_path'] = f'{base}/video{ext}'
+        src = fit_upload(a.video, sh['info']['duration'], study)
+        ext = os.path.splitext(src)[1].lower(); DB.put_file(f'{base}/video{ext}', src); row['video_path'] = f'{base}/video{ext}'
     DB.upsert('cbe_videos', [row])
     shots, frames = [], []
     for s in sh['shots']:
