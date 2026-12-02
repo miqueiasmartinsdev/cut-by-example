@@ -56,7 +56,7 @@ energy = S.sum(1); edb = 20 * np.log10(energy + 1e-9)
 peaks = [i for i in range(2, len(flux) - 2) if flux[i] > thr[i] and flux[i] == flux[i - 2:i + 3].max()]
 speech = []
 if a.words and os.path.exists(a.words):
-    speech = [(w['start'], w['end']) for w in json.load(open(a.words, encoding='utf-8'))['words']]
+    speech = [(w['start'], w['end']) for w in json.load(open(a.words, encoding='utf-8-sig'))['words']]
 def in_speech(t): return any(s - 0.03 <= t <= e + 0.03 for s, e in speech)
 
 events, last = [], -1

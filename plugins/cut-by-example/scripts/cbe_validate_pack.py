@@ -13,7 +13,7 @@ def warn(m): warns.append(m)
 pj = os.path.join(pack, '.claude-plugin', 'plugin.json')
 if not os.path.exists(pj): err('missing .claude-plugin/plugin.json')
 else:
-    m = json.load(open(pj, encoding='utf-8'))
+    m = json.load(open(pj, encoding='utf-8-sig'))
     name = m.get('name', '')
     if not re.fullmatch(r'[a-z0-9][a-z0-9-]*', name): err('plugin name must be kebab-case')
     if 'cut-by-example' not in (m.get('dependencies') or []): err('plugin.json must list "cut-by-example" in dependencies')
@@ -36,7 +36,7 @@ else:
         rows = [l for l in t.splitlines() if l.startswith('|') and not set(l) <= set('|-: ')]
         if len(rows) < 4: err('scenes.md needs a table with at least 3 scene types (Type | Design | Animation | When & why)')
     if os.path.exists(os.path.join(sd, 'style.json')):
-        sj = json.load(open(os.path.join(sd, 'style.json'), encoding='utf-8'))
+        sj = json.load(open(os.path.join(sd, 'style.json'), encoding='utf-8-sig'))
         for k in ('mode', 'canvas', 'palette', 'fonts'):
             if k not in sj: err(f'style.json missing "{k}"')
         if sj.get('mode') not in ('real', 'story-3d'): err('style.json "mode" must be "real" or "story-3d"')

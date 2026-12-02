@@ -31,7 +31,7 @@ class Local:
         dst = os.path.join(self.root, path); os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copyfile(src, dst)
     def upsert(self, table, rows):
         f = os.path.join(self.root, '_db', table + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
-        data = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else []
+        data = json.load(open(f, encoding='utf-8-sig')) if os.path.exists(f) else []
         keys = {'cbe_styles': ('id',), 'cbe_videos': ('id',), 'cbe_transcripts': ('video_id',)}.get(table, ('video_id', 'idx') if table != 'cbe_frames' else ('video_id', 't_s'))
         idx = {tuple(r.get(k) for k in keys): i for i, r in enumerate(data)}
         for r in rows:
@@ -40,13 +40,13 @@ class Local:
             else: idx[k] = len(data); data.append(r)
         json.dump(data, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
     def update(self, table, match, values):
-        f = os.path.join(self.root, '_db', table + '.json'); data = json.load(open(f, encoding='utf-8'))
+        f = os.path.join(self.root, '_db', table + '.json'); data = json.load(open(f, encoding='utf-8-sig'))
         for r in data:
             if all(r.get(k) == v for k, v in match.items()): r.update(values)
         json.dump(data, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
     def select(self, table):
         f = os.path.join(self.root, '_db', table + '.json')
-        return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else []
+        return json.load(open(f, encoding='utf-8-sig')) if os.path.exists(f) else []
 
 
 class Supa:
@@ -100,8 +100,8 @@ def setup(_):
 
 def push_style(a):
     sk = os.path.join(a.pack, 'skills'); sd = os.path.join(sk, os.listdir(sk)[0])
-    sj = json.load(open(os.path.join(sd, 'style.json'), encoding='utf-8'))
-    pj = json.load(open(os.path.join(a.pack, '.claude-plugin', 'plugin.json'), encoding='utf-8'))
+    sj = json.load(open(os.path.join(sd, 'style.json'), encoding='utf-8-sig'))
+    pj = json.load(open(os.path.join(a.pack, '.claude-plugin', 'plugin.json'), encoding='utf-8-sig'))
     rd = lambda f: open(os.path.join(sd, f), encoding='utf-8').read() if os.path.exists(os.path.join(sd, f)) else None
     DB.upsert('cbe_styles', [{'id': pj['name'], 'name': pj['name'], 'creator': a.creator, 'description': pj.get('description'),
                               'mode': sj.get('mode', 'real'), 'style_md': rd('style.md'), 'scenes_md': rd('scenes.md'), 'style_json': sj}])
@@ -126,11 +126,11 @@ def fit_upload(video, dur, workdir):
 
 
 def push_video(a):
-    study = a.study; sh = json.load(open(os.path.join(study, 'shots.json'), encoding='utf-8'))
+    study = a.study; sh = json.load(open(os.path.join(study, 'shots.json'), encoding='utf-8-sig'))
     vslug = slug(a.title or os.path.splitext(os.path.basename(a.video))[0]); vid = f'{a.style}/{vslug}'; base = vid
     if not [s for s in DB.select('cbe_styles') if s['id'] == a.style]:
         DB.upsert('cbe_styles', [{'id': a.style, 'name': a.style, 'creator': a.creator, 'mode': 'real'}])
-    meas = json.load(open(os.path.join(study, 'measures.json'), encoding='utf-8')) if os.path.exists(os.path.join(study, 'measures.json')) else None
+    meas = json.load(open(os.path.join(study, 'measures.json'), encoding='utf-8-sig')) if os.path.exists(os.path.join(study, 'measures.json')) else None
     row = {'id': vid, 'style_id': a.style, 'title': a.title or vslug, 'creator': a.creator, 'source_url': a.source_url,
            'duration_s': sh['info']['duration'], 'width': sh['info']['width'], 'height': sh['info']['height'], 'fps': sh['info']['fps'], 'stats': sh['stats'], 'measures': meas}
     if not a.no_video:
@@ -150,11 +150,11 @@ def push_video(a):
     DB.upsert('cbe_shots', shots); DB.upsert('cbe_frames', frames)
     wj = os.path.join(study, 'words.json')
     if os.path.exists(wj):
-        w = json.load(open(wj, encoding='utf-8'))
+        w = json.load(open(wj, encoding='utf-8-sig'))
         DB.upsert('cbe_transcripts', [{'video_id': vid, 'language': w.get('language'), 'text': ' '.join(x['text'] for x in w['words']), 'words': w['words'], 'segments': w.get('segments')}])
     n_ev = 0
     if a.sound and os.path.exists(os.path.join(a.sound, 'events.json')):
-        ev = json.load(open(os.path.join(a.sound, 'events.json'), encoding='utf-8'))
+        ev = json.load(open(os.path.join(a.sound, 'events.json'), encoding='utf-8-sig'))
         rows = []
         for e in ev['events']:
             r = {'video_id': vid, 'idx': e['idx'], 't_s': e['t'], 'dur_s': e['dur'], 'kind': e['kind'], 'features': e['features'], 'prompt': e['prompt']}
@@ -168,7 +168,7 @@ def push_video(a):
 
 
 def label(a):
-    for l in json.load(open(a.labels, encoding='utf-8')):
+    for l in json.load(open(a.labels, encoding='utf-8-sig')):
         DB.update('cbe_shots', {'video_id': l['video'], 'idx': l['idx']}, {k: l[k] for k in ('scene_type', 'notes') if k in l})
     print('labels saved')
 

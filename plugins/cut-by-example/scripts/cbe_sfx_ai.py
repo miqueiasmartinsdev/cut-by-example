@@ -37,7 +37,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('cues'); ap.add_argument('out')
     ap.add_argument('--duration', type=float); ap.add_argument('--provider', default='elevenlabs'); ap.add_argument('--cache', default='./cbe-sfx-cache')
     a = ap.parse_args(); os.makedirs(a.cache, exist_ok=True)
-    cues = json.load(open(a.cues, encoding='utf-8'))
+    cues = json.load(open(a.cues, encoding='utf-8-sig'))
     dur = a.duration or max(c['t'] + c.get('dur', 2) for c in cues) + 1
     mix = np.zeros(int(dur * SR)); made = 0
     synth = None

@@ -217,7 +217,7 @@ SOUNDS = {k: v for k, v in dict(globals()).items() if inspect.isfunction(v) and 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('cues'); ap.add_argument('out'); ap.add_argument('--duration', type=float, default=None)
     a = ap.parse_args()
-    cues = json.load(open(a.cues, encoding='utf-8'))
+    cues = json.load(open(a.cues, encoding='utf-8-sig'))
     dur = a.duration or max(c['t'] + c.get('dur', 2) for c in cues) + 1
     mix = np.zeros(int(dur * SR))
     for c in cues:
