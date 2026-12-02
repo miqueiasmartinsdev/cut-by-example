@@ -8,6 +8,14 @@ argument-hint: <raw video>
 
 Community style pack. Inspired by public videos of the creator Kallaway; not made or endorsed by him.
 
+## First run
+
+Before planning, check that FFmpeg (`ffmpeg` and `ffprobe`), Python 3.9+, Node.js 18+ and npm are available in the shell that will run the edit. Check Python packages with `python -c "import PIL, numpy, faster_whisper"`, using `python3` if that is the available interpreter. Skip setup when these checks pass.
+
+If Windows tools are missing and WinGet is available, use `winget install --exact --id <id>` for only the missing tools: `Gyan.FFmpeg`, `Python.Python.3.12`, or `OpenJS.NodeJS.LTS`. Use the session's normal tool permissions. If any Python imports fail, install the libraries with the same interpreter: `python -m pip install pillow numpy faster-whisper`. On other platforms, use the available system package manager or give the user the command for the missing tool if it cannot be installed in the session. Recheck after installation. If Windows added a tool to PATH but this session still cannot see it, reopen Claude Code before starting the edit.
+
+## Edit the video
+
 1. Read `style.md`, `scenes.md` and `style.json` in this folder. They are the rules for every decision below.
 2. Use the Cut by Example engine (installed as a dependency):
    - `/cut-by-example:plan` with this style: transcribe the raw video, build the line-by-line plan, pick a scene type

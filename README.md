@@ -48,35 +48,28 @@ A style pack records the visual rules and a table of scene types, including what
 
 ## Get started
 
-### Windows quick setup
+In **Claude Code 2.1.275 or later**, run:
 
-With Claude Code 2.1.292 or later installed, run this in **PowerShell**:
+```text
+/plugin install kallaway --marketplace miqueiasmartinsdev/cut-by-example
+```
+
+Confirm the installation, then open the folder with your video and tell Claude: **“Edit my-video.mp4 in the Kallaway style.”** You can also use `/kallaway:edit ./my-video.mp4`.
+
+The Kallaway pack installs the core plugin as a dependency. On the first edit, Claude checks for FFmpeg, Python and Node.js and prepares missing dependencies with you before it starts the edit.
+
+<details>
+<summary>Terminal setup and troubleshooting</summary>
+
+On Windows, the [setup script](scripts/setup-windows.ps1) is an alternative if you want to set everything up in PowerShell. It requires Claude Code 2.1.292 or later and uses WinGet if a system tool is missing.
 
 ```powershell
 & ([scriptblock]::Create((Invoke-RestMethod 'https://raw.githubusercontent.com/miqueiasmartinsdev/cut-by-example/main/scripts/setup-windows.ps1')))
 ```
 
-The [setup script](scripts/setup-windows.ps1) uses WinGet for missing Python, Node.js and FFmpeg tools, installs the Python libraries, and adds the marketplace and the Kallaway pack. The pack brings in the core engine automatically.
+For manual setup, install [FFmpeg](https://ffmpeg.org/), Python 3.9+ and Node.js 18+. Run `python -m pip install pillow numpy faster-whisper` in your terminal. On systems where the interpreter is named `python3`, use that name.
 
-Open Claude Code from the same PowerShell session by running `claude`. Then edit your footage:
-
-```text
-/kallaway:edit ./footage/raw-video.mp4
-```
-
-### Manual setup
-
-If you already have [FFmpeg](https://ffmpeg.org/), Python 3.9+ and Node.js 18+, install the Python libraries in your terminal:
-
-```sh
-python -m pip install pillow numpy faster-whisper
-```
-
-Then run this inside Claude Code 2.1.275 or later:
-
-```text
-/plugin install kallaway --marketplace miqueiasmartinsdev/cut-by-example
-```
+</details>
 
 ### Create your own style
 
@@ -123,8 +116,8 @@ The [Claude.ai exporter](plugins/cut-by-example/scripts/cbe_export_claudeai.py) 
 
 **Mostre o estilo. Edite o próximo.** O Cut by Example transforma uma pasta de vídeos de referência em um pacote de estilo reutilizável. Para editar um vídeo novo, o Claude usa esse pacote para montar um plano frase a frase, apresentar prévias e renderizar o MP4 com o Remotion depois da sua revisão.
 
-1. Execute a [instalação rápida no PowerShell](#windows-quick-setup) e abra o Claude Code com `claude`.
-2. Rode `/kallaway:edit ./videos/meu-video.mp4` com a sua gravação.
+1. Use o [comando de instalação](#get-started) dentro do Claude Code.
+2. Diga **“Edite meu-video.mp4 no estilo Kallaway”**. Na primeira edição, o Claude verifica as dependências locais.
 3. Para criar um estilo, use `/cut-by-example:learn ./referencias meu-estilo` e revise a pasta `./cbe-styles/meu-estilo/`.
 
 O fluxo local usa FFmpeg, Python e Node.js. O [guia de contribuição](CONTRIBUTING.md) explica como publicar seu estilo com materiais próprios ou que você pode redistribuir.
