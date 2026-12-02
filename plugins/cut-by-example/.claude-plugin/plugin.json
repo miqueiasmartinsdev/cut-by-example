@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "cut-by-example",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A Claude Code plugin that learns how reference videos are edited and applies those patterns to your footage.",
   "author": {"name": "Cut by Example"},
   "license": "MIT",

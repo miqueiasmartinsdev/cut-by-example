@@ -51,12 +51,14 @@ A style pack records the visual rules and a table of scene types, including what
 In **Claude Code 2.1.275 or later**, run:
 
 ```text
-/plugin install kallaway --marketplace miqueiasmartinsdev/cut-by-example
+/plugin install cut-by-example --marketplace miqueiasmartinsdev/cut-by-example
 ```
 
-Confirm the installation, then open the folder with your video and tell Claude: **“Edit my-video.mp4 in the Kallaway style.”** You can also use `/kallaway:edit ./my-video.mp4`.
+Confirm the installation, then open your working folder and send Claude your first message:
 
-The Kallaway pack installs the core plugin as a dependency. On the first edit, Claude checks for FFmpeg, Python and Node.js and prepares missing dependencies with you before it starts the edit.
+> Learn the editing style from the videos in ./references and save it as my-style.
+
+Claude checks the tools it needs, studies the local MP4s and saves a reusable pack. No style pack is required to get started.
 
 <details>
 <summary>Terminal setup and troubleshooting</summary>
@@ -71,18 +73,17 @@ For manual setup, install [FFmpeg](https://ffmpeg.org/), Python 3.9+ and Node.js
 
 </details>
 
-### Create your own style
+### Edit with the style you learned
 
-Install the core plugin directly if you want to start with your own reference library.
+Review your pack in `./cbe-styles/my-style/`. Then, from the same working folder, ask Claude:
 
-```text
-/plugin install cut-by-example@cut-by-example
-/cut-by-example:learn ./references my-style
-```
+> Edit ./my-video.mp4 using my-style.
 
-Review the style pack in `./cbe-styles/my-style/`. To try it locally, launch Claude Code from your shell with `claude --plugin-dir ./cbe-styles/my-style`. Use `/cut-by-example:publish` to validate a pack and prepare it for submission to the library. See the [contribution guide](CONTRIBUTING.md) for the asset and licensing rules.
+You can also use `/cut-by-example:learn ./references my-style` and `/cut-by-example:plan ./my-video.mp4 my-style`. Use `/cut-by-example:publish` to validate and prepare a pack for submission. See the [contribution guide](CONTRIBUTING.md) for the asset and licensing rules.
 
 ## Style library
+
+These packs are optional if you want to start with a ready-made style.
 
 | Pack | Designed for | Install in Claude Code |
 | --- | --- | --- |
@@ -110,15 +111,15 @@ The [Claude.ai exporter](plugins/cut-by-example/scripts/cbe_export_claudeai.py) 
 | [`templates/real-footage/`](plugins/cut-by-example/templates/real-footage/) · [`templates/story-3d/`](plugins/cut-by-example/templates/story-3d/) | Remotion templates for recorded footage and animated stories |
 | [`plugins/styles/`](plugins/styles/) | Installable style packs |
 | [`docs/brand/`](docs/brand/) | Creator wordmark, project icon and cover |
-| [`scripts/setup-windows.ps1`](scripts/setup-windows.ps1) | Windows setup for the Kallaway pack and local dependencies |
+| [`scripts/setup-windows.ps1`](scripts/setup-windows.ps1) | Windows setup for the core plugin and local dependencies |
 
 ## Português
 
 **Mostre o estilo. Edite o próximo.** O Cut by Example transforma uma pasta de vídeos de referência em um pacote de estilo reutilizável. Para editar um vídeo novo, o Claude usa esse pacote para montar um plano frase a frase, apresentar prévias e renderizar o MP4 com o Remotion depois da sua revisão.
 
 1. Use o [comando de instalação](#get-started) dentro do Claude Code.
-2. Diga **“Edite meu-video.mp4 no estilo Kallaway”**. Na primeira edição, o Claude verifica as dependências locais.
-3. Para criar um estilo, use `/cut-by-example:learn ./referencias meu-estilo` e revise a pasta `./cbe-styles/meu-estilo/`.
+2. Diga **“Aprenda o estilo dos vídeos da pasta ./referencias e salve como meu-estilo”**.
+3. Depois de revisar o pacote, diga **“Edite ./meu-video.mp4 usando meu-estilo”**.
 
 O fluxo local usa FFmpeg, Python e Node.js. O [guia de contribuição](CONTRIBUTING.md) explica como publicar seu estilo com materiais próprios ou que você pode redistribuir.
 

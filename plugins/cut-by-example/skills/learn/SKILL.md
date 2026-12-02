@@ -14,8 +14,7 @@ Reply in the user's language (Portuguese or English).
 - A style name in kebab-case (ask if missing). Explain that videos stay on their machine.
 
 ## Steps
-1. **Check tools**: `ffmpeg -version`, `python -c "import PIL, numpy"`; optional `faster_whisper` for transcripts.
-   If something is missing, tell the user the exact install command and continue with what is available.
+1. **Check tools**: follow `<root>/reference/local-setup.md` for analysis. Transcription is optional for learning.
 2. **Extract** (one command does cuts, keyframes, in-shot samples, contact sheets, palette, loudness, transcript):
    `python <root>/scripts/cbe_study.py "<folder>" "<workdir>/study" [--lang pt|en]`
    Use `<workdir>` = `./cbe-work/<style-name>` in the user's current folder.
@@ -34,5 +33,4 @@ Reply in the user's language (Portuguese or English).
 6. **Validate**: `python <root>/scripts/cbe_validate_pack.py ./cbe-styles/<style-name>` and fix errors.
 7. **Review with the user**: show a short summary (fundamentals, the scene table, the 3 most distinctive rules)
    and ask what to correct. Their corrections are the most valuable part — write them into style.md.
-8. Tell them how to use it locally (`claude --plugin-dir ./cbe-styles/<style-name>` or add it to a marketplace)
-   and how to share it (`/cut-by-example:publish`).
+8. Tell them they can ask “Edit ./my-video.mp4 using <style-name>” from this same working folder. Optional: share the pack with `/cut-by-example:publish`.

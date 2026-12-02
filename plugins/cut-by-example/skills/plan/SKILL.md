@@ -1,6 +1,6 @@
 ---
 name: plan
-description: Build the line-by-line edit plan for a new video in a chosen Cut by Example style - every script line with the scene type and what appears on screen. Use when the user wants to plan an edit, "planejar a edição", "monte o plano", or before editing a video with a style pack.
+description: Build the line-by-line edit plan for a new video in a chosen Cut by Example style - every script line with the scene type and what appears on screen. Use when the user wants to plan an edit, "planejar a edição", "monte o plano", or asks to edit footage using a learned or installed style.
 argument-hint: <video or script> [style]
 ---
 
@@ -11,8 +11,10 @@ Engine root = two folders above this skill's base directory. Reply in the user's
 A good plan is the difference between a pretty video and an engaging one. Never skip it.
 
 1. **Load the style**: the style pack's `style.md`, `scenes.md`, `style.json` (from the style skill the user invoked,
-   or ask which installed style to use; list them with `/cut-by-example:styles`).
-2. **Get the script with timings**:
+   from a supplied pack path, or, for a named local style, from the single skill folder under
+   `./cbe-styles/<style-name>/skills/`). If no style was named, ask which style or reference folder to use.
+   When they give references, learn the style first using the `learn` skill. Keep the selected pack path with the plan.
+2. **Get the script with timings**. If transcription is needed, follow `<root>/reference/local-setup.md` for it:
    - Real footage: `python <root>/scripts/cbe_transcribe.py "<video>" "<workdir>" --lang <pt|en>` → `words.json`.
    - Story with narration audio: transcribe the narration the same way. If the user already has word timings
      (e.g. `palavras-narracao.json`, a timeline or storyboard), use those.

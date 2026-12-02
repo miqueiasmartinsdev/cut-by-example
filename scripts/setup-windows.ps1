@@ -70,15 +70,13 @@ if (-not (Test-Application python.exe $pythonCheck) -or
 python.exe -m pip install pillow numpy faster-whisper
 if ($LASTEXITCODE -ne 0) { throw 'Python dependency installation failed.' }
 
-& $claude plugin install kallaway --marketplace miqueiasmartinsdev/cut-by-example --scope user
+& $claude plugin install cut-by-example --marketplace miqueiasmartinsdev/cut-by-example --scope user
 if ($LASTEXITCODE -ne 0) { throw 'The Claude Code plugin installation failed.' }
 
 & $claude plugin marketplace update cut-by-example
 if ($LASTEXITCODE -ne 0) { throw 'Could not refresh the Cut by Example marketplace.' }
 
-foreach ($plugin in @('cut-by-example@cut-by-example', 'kallaway@cut-by-example')) {
-    & $claude plugin update $plugin --scope user
-    if ($LASTEXITCODE -ne 0) { throw "Could not update $plugin." }
-}
+& $claude plugin update cut-by-example@cut-by-example --scope user
+if ($LASTEXITCODE -ne 0) { throw 'Could not update the Cut by Example plugin.' }
 
-Write-Host 'Setup complete. Run claude, then /kallaway:edit ./meu-video.mp4'
+Write-Host 'Setup complete. Open Claude Code and ask it to learn a style from your reference videos.'

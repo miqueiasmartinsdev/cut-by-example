@@ -7,7 +7,7 @@ argument-hint: <video> [style]
 # Edit and render (Cut by Example)
 
 Engine root = two folders above this skill's base directory. Templates: `<root>/templates`. Reply in the user's language.
-Before anything, read `<root>/reference/quality-rules.md` — these rules are non-negotiable.
+Read `<root>/reference/quality-rules.md`. If no approved plan exists, start with the `plan` skill, which also resolves the user’s local style pack. After approval, use the same pack and follow `<root>/reference/local-setup.md` for rendering.
 
 ## 0. Pick the mode from the style's style.json
 - `"mode": "real"` → the user's own footage. Template: `<root>/templates/real-footage`.
