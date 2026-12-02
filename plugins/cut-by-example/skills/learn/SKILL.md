@@ -18,6 +18,9 @@ Reply in the user's language (Portuguese or English).
 2. **Extract** (one command does cuts, keyframes, in-shot samples, contact sheets, palette, loudness, transcript):
    `python <root>/scripts/cbe_study.py "<folder>" "<workdir>/study" [--lang pt|en]`
    Use `<workdir>` = `./cbe-work/<style-name>` in the user's current folder.
+   **Sound design**: for each reference also run `python <root>/scripts/cbe_sound.py "<video>" "<workdir>/sound/<video>" --words "<workdir>/study/<video>/words.json"`
+   (add `--demucs` when `python -c "import demucs"` works — it removes the voice first and finds effects under speech).
+   Read `events.json` (kinds, rhythm of effects) and look at a few `spectro/*.png`.
 3. **Look at every contact sheet** (`study/<video>/sheet_*.jpg`) with the Read tool, video by video.
    Read `study/summary.json` (shot length, cuts/min, palette, loudness, words/min) and the transcripts.
    Open single frames from `frames/` when a detail matters (font, radius, layout zones).
@@ -33,4 +36,10 @@ Reply in the user's language (Portuguese or English).
 6. **Validate**: `python <root>/scripts/cbe_validate_pack.py ./cbe-styles/<style-name>` and fix errors.
 7. **Review with the user**: show a short summary (fundamentals, the scene table, the 3 most distinctive rules)
    and ask what to correct. Their corrections are the most valuable part — write them into style.md.
-8. Tell them they can ask “Edit ./my-video.mp4 using <style-name>” from this same working folder. Optional: share the pack with `/cut-by-example:publish`.
+8. **Reference library (optional, recommended)**: if the user has a library configured (`.env` with
+   `CBE_LIBRARY_BACKEND`, see `<root>/reference/library.md`), upload everything so any agent can see the real examples:
+   `python <root>/scripts/cbe_library.py push-style ./cbe-styles/<style-name> --creator "<creator>"` and, per video,
+   `python <root>/scripts/cbe_library.py push-video <style-name> "<video>" --study <workdir>/study/<video> --sound <workdir>/sound/<video> --creator "<creator>" --source-url "<url if known>"`.
+   Then label the shots you classified with the library MCP tool `label_shots` (or `cbe_library.py label labels.json`)
+   so `find_scenes` returns examples per scene type.
+9. Tell them they can ask “Edit ./my-video.mp4 using <style-name>” from this same working folder. Optional: share the pack with `/cut-by-example:publish`.

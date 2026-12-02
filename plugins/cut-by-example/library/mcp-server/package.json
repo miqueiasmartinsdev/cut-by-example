@@ -1,0 +1,10 @@
+{
+  "name": "cut-by-example-library-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that gives AI agents access to the Cut by Example reference library (frames, videos, transcripts, sound events).",
+  "type": "module",
+  "bin": {"cbe-library-mcp": "src/stdio.mjs"},
+  "scripts": {"start": "node src/stdio.mjs", "http": "node src/http-local.mjs"},
+  "dependencies": {"@modelcontextprotocol/sdk": "^1.32.2", "zod": "^3.25.0"},
+  "engines": {"node": ">=18"}
+}

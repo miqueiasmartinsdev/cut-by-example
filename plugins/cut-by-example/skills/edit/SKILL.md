@@ -34,7 +34,13 @@ wrong prop use). Repeat until clean. Show the sheet to the user for approval on 
 ## 4. Sound design
 1. Write `cues.json` — one cue per on-screen event: `{"t": seconds, "sound": "pop|swish|whoosh|thump|tick|cash|...", "gain": 0.3-0.8}`.
    Also write a readable cue sheet table (time | what happens | sound) for the user.
-2. `python <root>/scripts/cbe_sfx.py cues.json public/sfx.wav --duration <video seconds>`.
+2. Generate the track:
+   - Built-in synth (no API): `python <root>/scripts/cbe_sfx.py cues.json public/sfx.wav --duration <video seconds>`.
+   - AI-generated effects that match the references (ElevenLabs by default, key in `.env` as `ELEVENLABS_API_KEY`):
+     give cues a `"prompt"` (take it from the library's `get_sound_events`/`view_sound`, or from `cbe_sound.py` events) and
+     `"dur"`, then `python <root>/scripts/cbe_sfx_ai.py cues.json public/sfx.wav --duration <video seconds>`.
+     Cues with `"sound"` still use the synth. Generated sounds are cached, so remixing is free.
+   - Before building each scene, look at real examples with the library tools (`find_scenes`, `view_frames`) when available.
 3. Music: Remotion `<Audio>` with the style's music volume (default 0.1) and fades; if only a part of the track is
    usable, loop that part with ffmpeg `atrim` + `acrossfade`.
 

@@ -27,3 +27,9 @@ A good plan is the difference between a pretty video and an engaging one. Never 
 5. **Hand it to the user**: offer the plan.html to refine (they paste the copied plan back) or let them edit plan.md.
    Wait for approval before building. Their specific ideas ("a funnel that splits into three...") override your draft.
 6. Save the approved plan as `<workdir>/plan/plan.approved.md`. Next step: the `edit` skill.
+
+## Using the reference library
+If the `cbe-library` MCP tools are available (see `<root>/reference/library.md`), use them while planning:
+`get_style` for the rules, `find_scenes` to SEE real examples of each scene type you are about to choose, `get_transcript`
+to see what was being said when the creator used that scene, and `get_sound_events` to plan the sound cues with the same
+kinds and density as the references. Put the example (video id + shot #) in the plan's Reference column.

@@ -102,6 +102,13 @@ These packs are optional if you want to start with a ready-made style.
 
 The [Claude.ai exporter](plugins/cut-by-example/scripts/cbe_export_claudeai.py) packages a style as a ZIP for study and planning in chat. Rendering runs locally through the Claude Code workflow.
 
+## Reference library for agents
+
+Keep every studied reference in full — video, frames of every shot, transcript and each sound effect — in a private
+library (local folder or Supabase) and give any AI agent access to it through an MCP server you can deploy on Vercel.
+Agents see real examples of each scene type while planning, and the sound design can be regenerated with ElevenLabs
+from the effects found in the references. Setup: [`plugins/cut-by-example/library`](plugins/cut-by-example/library/README.md).
+
 ## Inside the repository
 
 | Location | Contents |
@@ -121,7 +128,7 @@ The [Claude.ai exporter](plugins/cut-by-example/scripts/cbe_export_claudeai.py) 
 2. Diga **“Aprenda o estilo dos vídeos da pasta ./referencias e salve como meu-estilo”**.
 3. Depois de revisar o pacote, diga **“Edite ./meu-video.mp4 usando meu-estilo”**.
 
-O fluxo local usa FFmpeg, Python e Node.js. O [guia de contribuição](CONTRIBUTING.md) explica como publicar seu estilo com materiais próprios ou que você pode redistribuir.
+Também há uma [biblioteca de referências](plugins/cut-by-example/library/README.md) (pasta local ou Supabase) com vídeos, quadros, transcrições e efeitos sonoros, que os agentes acessam por um servidor MCP hospedado na Vercel; o sound design pode ser recriado com o ElevenLabs. O fluxo local usa FFmpeg, Python e Node.js. O [guia de contribuição](CONTRIBUTING.md) explica como publicar seu estilo com materiais próprios ou que você pode redistribuir.
 
 ## License
 

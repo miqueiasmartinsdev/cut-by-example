@@ -7,3 +7,5 @@ __pycache__/
 *.wav
 public/narracao.mp3
 public/musica*.mp3
+.env
+cbe-sfx-cache/
