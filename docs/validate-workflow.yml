@@ -1,0 +1,11 @@
+name: validate
+on: [push, pull_request]
+jobs:
+  packs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Validate style packs
+        run: for p in plugins/styles/*/; do python plugins/cut-by-example/scripts/cbe_validate_pack.py "$p"; done

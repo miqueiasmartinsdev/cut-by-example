@@ -1,0 +1,438 @@
+{
+  "projeto": "UranoBlox — A Corda",
+  "fps": 30,
+  "resolucao_fonte": [
+    360,
+    640
+  ],
+  "resolucao_render": [
+    1080,
+    1920
+  ],
+  "duracao_video_s": 37.266666666666666,
+  "duracao_mp3_s": 35.88,
+  "quadros": 1118,
+  "audio": "narracao-completa.mp3",
+  "tomadas": [
+    {
+      "tomada": 1,
+      "sequencia": "A queda",
+      "direcao": "Close do escalador azul contra a parede de gelo. Abra com o rosto e a corda visíveis no centro.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 0.0,
+        "fim_exclusivo": 2.333333
+      },
+      "mp3_s": {
+        "inicio": 0.0,
+        "fim_exclusivo": 2.384
+      },
+      "quadros_referencia": {
+        "primeiro": 1,
+        "ultimo": 70,
+        "imagem": "referencia/quadros/frame_000035.jpg"
+      },
+      "fala_na_janela": "Esse homem, de repente, cortou a corda que segurava"
+    },
+    {
+      "tomada": 2,
+      "sequencia": "A queda",
+      "direcao": "Ângulo alto junto à parede mostra o escalador azul e o amigo abaixo. Separe as duas silhuetas para ficar claro quem está em cada posição.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 2.333333,
+        "fim_exclusivo": 3.5
+      },
+      "mp3_s": {
+        "inicio": 2.384,
+        "fim_exclusivo": 3.701
+      },
+      "quadros_referencia": {
+        "primeiro": 71,
+        "ultimo": 105,
+        "imagem": "referencia/quadros/frame_000088.jpg"
+      },
+      "fala_na_janela": "o seu melhor amigo,"
+    },
+    {
+      "tomada": 3,
+      "sequencia": "A queda",
+      "direcao": "Plano frontal do amigo de capacete vermelho durante a queda. O trecho passa pelo impacto e pela imobilidade sobre a neve.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 3.5,
+        "fim_exclusivo": 7.766667
+      },
+      "mp3_s": {
+        "inicio": 3.701,
+        "fim_exclusivo": 7.405
+      },
+      "quadros_referencia": {
+        "primeiro": 106,
+        "ultimo": 233,
+        "imagem": "referencia/quadros/frame_000169.jpg"
+      },
+      "fala_na_janela": "fazendo ele despencar de uma altura de quinze metros. O impacto da queda fez ele quebrar"
+    },
+    {
+      "tomada": 4,
+      "sequencia": "A queda",
+      "direcao": "Close do amigo no chão. Deixe o uniforme branco e vermelho e o capacete reconhecíveis, sem acrescentar ferimentos gráficos.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 7.766667,
+        "fim_exclusivo": 9.066667
+      },
+      "mp3_s": {
+        "inicio": 7.405,
+        "fim_exclusivo": 8.831
+      },
+      "quadros_referencia": {
+        "primeiro": 234,
+        "ultimo": 272,
+        "imagem": "referencia/quadros/frame_000253.jpg"
+      },
+      "fala_na_janela": "vários ossos."
+    },
+    {
+      "tomada": 5,
+      "sequencia": "Poltrona e hospital",
+      "direcao": "Troca para o narrador sentado. Coloque o UranoBlox no lugar do avatar vermelho na poltrona, mantendo o ambiente e o enquadramento.",
+      "trocar_personagem_pelo_uranoblox": true,
+      "referencia_s": {
+        "inicio": 9.066667,
+        "fim_exclusivo": 10.5
+      },
+      "mp3_s": {
+        "inicio": 8.831,
+        "fim_exclusivo": 10.11
+      },
+      "quadros_referencia": {
+        "primeiro": 273,
+        "ultimo": 315,
+        "imagem": "referencia/quadros/frame_000294.jpg"
+      },
+      "fala_na_janela": "Porém, o homem sobreviveu."
+    },
+    {
+      "tomada": 6,
+      "sequencia": "Poltrona e hospital",
+      "direcao": "O amigo está na cama de hospital, com bandagens e capacete vermelho. A atuação passa do despertar para a confusão.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 10.5,
+        "fim_exclusivo": 13.366667
+      },
+      "mp3_s": {
+        "inicio": 10.11,
+        "fim_exclusivo": 13.171
+      },
+      "quadros_referencia": {
+        "primeiro": 316,
+        "ultimo": 401,
+        "imagem": "referencia/quadros/frame_000358.jpg"
+      },
+      "fala_na_janela": "E depois que ele acordou no hospital, ele não se lembrava de nada."
+    },
+    {
+      "tomada": 7,
+      "sequencia": "Depoimento e prisão",
+      "direcao": "Close do escalador azul dando seu depoimento. A tensão vem do rosto e do gesto dos braços.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 13.366667,
+        "fim_exclusivo": 15.066667
+      },
+      "mp3_s": {
+        "inicio": 13.171,
+        "fim_exclusivo": 14.485
+      },
+      "quadros_referencia": {
+        "primeiro": 402,
+        "ultimo": 452,
+        "imagem": "referencia/quadros/frame_000427.jpg"
+      },
+      "fala_na_janela": "Aquele homem jurou que estava tentando"
+    },
+    {
+      "tomada": 8,
+      "sequencia": "Depoimento e prisão",
+      "direcao": "Contraplano com o investigador de uniforme azul e o escalador em primeiro plano, no mesmo eixo do depoimento.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 15.066667,
+        "fim_exclusivo": 16.633333
+      },
+      "mp3_s": {
+        "inicio": 14.485,
+        "fim_exclusivo": 16.023
+      },
+      "quadros_referencia": {
+        "primeiro": 453,
+        "ultimo": 499,
+        "imagem": "referencia/quadros/frame_000476.jpg"
+      },
+      "fala_na_janela": "salvar o seu melhor amigo."
+    },
+    {
+      "tomada": 9,
+      "sequencia": "Depoimento e prisão",
+      "direcao": "Volta à poltrona. UranoBlox entrega a virada em que ninguém acredita no escalador.",
+      "trocar_personagem_pelo_uranoblox": true,
+      "referencia_s": {
+        "inicio": 16.633333,
+        "fim_exclusivo": 18.0
+      },
+      "mp3_s": {
+        "inicio": 16.023,
+        "fim_exclusivo": 17.493
+      },
+      "quadros_referencia": {
+        "primeiro": 500,
+        "ultimo": 540,
+        "imagem": "referencia/quadros/frame_000520.jpg"
+      },
+      "fala_na_janela": "Mas ninguém acreditou nele. Ele"
+    },
+    {
+      "tomada": 10,
+      "sequencia": "Depoimento e prisão",
+      "direcao": "Plano escuro com o guarda na frente e o escalador azul atrás das grades. Sustente a leitura da condenação.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 18.0,
+        "fim_exclusivo": 20.233333
+      },
+      "mp3_s": {
+        "inicio": 17.493,
+        "fim_exclusivo": 19.668
+      },
+      "quadros_referencia": {
+        "primeiro": 541,
+        "ultimo": 607,
+        "imagem": "referencia/quadros/frame_000574.jpg"
+      },
+      "fala_na_janela": "foi condenado à prisão por trinta anos."
+    },
+    {
+      "tomada": 11,
+      "sequencia": "A câmera",
+      "direcao": "Plano geral da parede com outro grupo de escaladores, em escala pequena diante do paredão. Marca a passagem de seis anos.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 20.233333,
+        "fim_exclusivo": 22.633333
+      },
+      "mp3_s": {
+        "inicio": 19.668,
+        "fim_exclusivo": 21.855
+      },
+      "quadros_referencia": {
+        "primeiro": 608,
+        "ultimo": 679,
+        "imagem": "referencia/quadros/frame_000643.jpg"
+      },
+      "fala_na_janela": "Seis anos depois, outro grupo de escaladores foi"
+    },
+    {
+      "tomada": 12,
+      "sequencia": "A câmera",
+      "direcao": "Terceira entrada da poltrona. UranoBlox conecta a passagem de tempo ao retorno ao mesmo local.",
+      "trocar_personagem_pelo_uranoblox": true,
+      "referencia_s": {
+        "inicio": 22.633333,
+        "fim_exclusivo": 23.866667
+      },
+      "mp3_s": {
+        "inicio": 21.855,
+        "fim_exclusivo": 22.628
+      },
+      "quadros_referencia": {
+        "primeiro": 680,
+        "ultimo": 716,
+        "imagem": "referencia/quadros/frame_000698.jpg"
+      },
+      "fala_na_janela": "ao mesmo local"
+    },
+    {
+      "tomada": 13,
+      "sequencia": "A câmera",
+      "direcao": "Plano mais próximo do novo grupo. Um dos escaladores olha em direção à fissura.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 23.866667,
+        "fim_exclusivo": 24.966667
+      },
+      "mp3_s": {
+        "inicio": 22.628,
+        "fim_exclusivo": 23.804
+      },
+      "quadros_referencia": {
+        "primeiro": 717,
+        "ultimo": 749,
+        "imagem": "referencia/quadros/frame_000733.jpg"
+      },
+      "fala_na_janela": "e viu uma câmera presa"
+    },
+    {
+      "tomada": 14,
+      "sequencia": "A câmera",
+      "direcao": "Insert da câmera escura presa na fresta clara. Mantenha o objeto legível sem competir com a legenda.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 24.966667,
+        "fim_exclusivo": 26.066667
+      },
+      "mp3_s": {
+        "inicio": 23.804,
+        "fim_exclusivo": 25.196
+      },
+      "quadros_referencia": {
+        "primeiro": 750,
+        "ultimo": 782,
+        "imagem": "referencia/quadros/frame_000766.jpg"
+      },
+      "fala_na_janela": "entre as pedras. Quando"
+    },
+    {
+      "tomada": 15,
+      "sequencia": "A câmera",
+      "direcao": "Investigador de uniforme azul diante do monitor. A cena liga a descoberta física à análise da gravação.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 26.066667,
+        "fim_exclusivo": 27.666667
+      },
+      "mp3_s": {
+        "inicio": 25.196,
+        "fim_exclusivo": 26.513
+      },
+      "quadros_referencia": {
+        "primeiro": 783,
+        "ultimo": 830,
+        "imagem": "referencia/quadros/frame_000806.jpg"
+      },
+      "fala_na_janela": "os investigadores foram olhar"
+    },
+    {
+      "tomada": 16,
+      "sequencia": "A câmera",
+      "direcao": "Corte de volta ao equipamento preso na parede. Use a mesma posição da câmera para manter continuidade.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 27.666667,
+        "fim_exclusivo": 28.733333
+      },
+      "mp3_s": {
+        "inicio": 26.513,
+        "fim_exclusivo": 27.652
+      },
+      "quadros_referencia": {
+        "primeiro": 831,
+        "ultimo": 862,
+        "imagem": "referencia/quadros/frame_000846.jpg"
+      },
+      "fala_na_janela": "a gravação da câmera,"
+    },
+    {
+      "tomada": 17,
+      "sequencia": "A câmera",
+      "direcao": "Reação do investigador junto ao monitor e à câmera. Deixe a surpresa preparar a revelação.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 28.733333,
+        "fim_exclusivo": 30.133333
+      },
+      "mp3_s": {
+        "inicio": 27.652,
+        "fim_exclusivo": 28.67
+      },
+      "quadros_referencia": {
+        "primeiro": 863,
+        "ultimo": 904,
+        "imagem": "referencia/quadros/frame_000883.jpg"
+      },
+      "fala_na_janela": "eles entraram em choque."
+    },
+    {
+      "tomada": 18,
+      "sequencia": "A revelação",
+      "direcao": "A gravação mostra uma rocha grande junto ao paredão. Posicione a pedra e a parede para deixar clara a direção do movimento.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 30.133333,
+        "fim_exclusivo": 33.0
+      },
+      "mp3_s": {
+        "inicio": 28.67,
+        "fim_exclusivo": 31.379
+      },
+      "quadros_referencia": {
+        "primeiro": 905,
+        "ultimo": 990,
+        "imagem": "referencia/quadros/frame_000947.jpg"
+      },
+      "fala_na_janela": "Uma pedra enorme vinha na direção dos dois amigos."
+    },
+    {
+      "tomada": 19,
+      "sequencia": "A revelação",
+      "direcao": "Retoma o escalador azul contra o gelo. A volta à imagem inicial ganha outro sentido depois da descoberta.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 33.0,
+        "fim_exclusivo": 35.0
+      },
+      "mp3_s": {
+        "inicio": 31.379,
+        "fim_exclusivo": 33.102
+      },
+      "quadros_referencia": {
+        "primeiro": 991,
+        "ultimo": 1050,
+        "imagem": "referencia/quadros/frame_001020.jpg"
+      },
+      "fala_na_janela": "Se ele não tivesse cortado a corda,"
+    },
+    {
+      "tomada": 20,
+      "sequencia": "A revelação",
+      "direcao": "Plano mais aberto dá escala à rocha perto da parede. Vincule o movimento à última frase da narração.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 35.0,
+        "fim_exclusivo": 36.166667
+      },
+      "mp3_s": {
+        "inicio": 33.102,
+        "fim_exclusivo": 34.281
+      },
+      "quadros_referencia": {
+        "primeiro": 1051,
+        "ultimo": 1085,
+        "imagem": "referencia/quadros/frame_001068.jpg"
+      },
+      "fala_na_janela": "a pedra ia derrubar os dois em"
+    },
+    {
+      "tomada": 21,
+      "sequencia": "A revelação",
+      "direcao": "Imagem final dos dois escaladores em quadro, com reação de susto. Deixe a fala concluir o que teria acontecido com a dupla.",
+      "trocar_personagem_pelo_uranoblox": false,
+      "referencia_s": {
+        "inicio": 36.166667,
+        "fim_exclusivo": 37.266666666666666
+      },
+      "mp3_s": {
+        "inicio": 34.281,
+        "fim_exclusivo": 35.88
+      },
+      "quadros_referencia": {
+        "primeiro": 1086,
+        "ultimo": 1118,
+        "imagem": "referencia/quadros/frame_001102.jpg"
+      },
+      "fala_na_janela": "direção à morte."
+    }
+  ]
+}

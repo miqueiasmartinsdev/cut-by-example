@@ -1,0 +1,12 @@
+{
+  "mode": "real",
+  "canvas": {"width": 1080, "height": 1920, "fps": 30},
+  "palette": {"bg_dark": "#1c1c1e", "bg_light": "#f2f1ee", "text": "#ffffff", "text_dark": "#141416", "accent": "#e0242a", "highlight_box": "#2f6bff"},
+  "fonts": {"title": "Inter", "caption": "Inter"},
+  "radius_px": 20,
+  "rhythm": {"new_element_every_s": [0.5, 1.0], "speaker_share": 0.28},
+  "captions": {"mode": "phrase", "y": 0.82, "highlight": "highlight_box"},
+  "layout": {"title_zone": [0.06, 0.30], "visual_zone": [0.30, 0.68], "speaker_zone": [0.68, 1.0]},
+  "music": {"volume": 0.08},
+  "scene_types": ["one-object", "phone-showcase", "circular-previews", "listicle", "script", "graph-number", "profile-card", "ai-prompt", "pipeline", "ui-selector", "users-field", "brain", "circular-lines", "roadmap", "calendar", "illustration", "cta", "aroll-text"]
+}

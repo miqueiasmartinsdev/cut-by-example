@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "kallaway",
+  "version": "0.1.0",
+  "description": "Cut by Example style pack inspired by Kallaway's educational short-form edits. Needs the cut-by-example engine.",
+  "author": {"name": "Cut by Example"},
+  "license": "MIT",
+  "dependencies": ["cut-by-example"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "cut-by-example",
+  "owner": {"name": "Cut by Example"},
+  "metadata": {"description": "Mostre o estilo. Edite o próximo. / Show the style. Edit the next one.", "version": "0.1.0"},
+  "plugins": [
+    {"name": "cut-by-example", "source": "./plugins/cut-by-example", "description": "Core engine: learns how reference videos are edited and applies those patterns to your footage."},
+    {"name": "kallaway", "source": "./plugins/styles/kallaway", "description": "Style pack inspired by Kallaway's educational short-form edits: cinematic text up top, animated explainer in the middle, speaker at the bottom."},
+    {"name": "uranoblox-stories", "source": "./plugins/styles/uranoblox-stories", "description": "Style pack for 3D Roblox-style story shorts narrated by a seated character, built with Remotion + three.js."}
+  ]
+}

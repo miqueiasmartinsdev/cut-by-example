@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "uranoblox-stories",
+  "version": "0.1.0",
+  "description": "Cut by Example style pack: 3D Roblox-style story shorts narrated by UranoBlox from his armchair. Needs the cut-by-example engine.",
+  "author": {"name": "Cut by Example"},
+  "license": "MIT",
+  "dependencies": ["cut-by-example"]
+}

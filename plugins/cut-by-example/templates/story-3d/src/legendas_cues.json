@@ -1,0 +1,647 @@
+[
+ {
+  "texto": "Esse",
+  "frame_inicio": 0,
+  "frame_fim": 16
+ },
+ {
+  "texto": "homem,",
+  "frame_inicio": 17,
+  "frame_fim": 24
+ },
+ {
+  "texto": "de",
+  "frame_inicio": 25,
+  "frame_fim": 27
+ },
+ {
+  "texto": "repente,",
+  "frame_inicio": 27,
+  "frame_fim": 42
+ },
+ {
+  "texto": "cortou",
+  "frame_inicio": 43,
+  "frame_fim": 49
+ },
+ {
+  "texto": "a",
+  "frame_inicio": 50,
+  "frame_fim": 55
+ },
+ {
+  "texto": "corda",
+  "frame_inicio": 56,
+  "frame_fim": 64
+ },
+ {
+  "texto": "que",
+  "frame_inicio": 65,
+  "frame_fim": 68
+ },
+ {
+  "texto": "segurava",
+  "frame_inicio": 69,
+  "frame_fim": 79
+ },
+ {
+  "texto": "o",
+  "frame_inicio": 80,
+  "frame_fim": 84
+ },
+ {
+  "texto": "seu",
+  "frame_inicio": 85,
+  "frame_fim": 87
+ },
+ {
+  "texto": "melhor",
+  "frame_inicio": 88,
+  "frame_fim": 94
+ },
+ {
+  "texto": "amigo,",
+  "frame_inicio": 95,
+  "frame_fim": 113
+ },
+ {
+  "texto": "fazendo",
+  "frame_inicio": 114,
+  "frame_fim": 118
+ },
+ {
+  "texto": "ele",
+  "frame_inicio": 119,
+  "frame_fim": 125
+ },
+ {
+  "texto": "despencar",
+  "frame_inicio": 126,
+  "frame_fim": 139
+ },
+ {
+  "texto": "de",
+  "frame_inicio": 140,
+  "frame_fim": 142
+ },
+ {
+  "texto": "uma",
+  "frame_inicio": 143,
+  "frame_fim": 145
+ },
+ {
+  "texto": "altura",
+  "frame_inicio": 146,
+  "frame_fim": 151
+ },
+ {
+  "texto": "de",
+  "frame_inicio": 152,
+  "frame_fim": 158
+ },
+ {
+  "texto": "quinze",
+  "frame_inicio": 159,
+  "frame_fim": 165
+ },
+ {
+  "texto": "metros.",
+  "frame_inicio": 166,
+  "frame_fim": 184
+ },
+ {
+  "texto": "O",
+  "frame_inicio": 185,
+  "frame_fim": 187
+ },
+ {
+  "texto": "impacto",
+  "frame_inicio": 187,
+  "frame_fim": 193
+ },
+ {
+  "texto": "da",
+  "frame_inicio": 194,
+  "frame_fim": 202
+ },
+ {
+  "texto": "queda",
+  "frame_inicio": 203,
+  "frame_fim": 207
+ },
+ {
+  "texto": "fez",
+  "frame_inicio": 208,
+  "frame_fim": 215
+ },
+ {
+  "texto": "ele",
+  "frame_inicio": 216,
+  "frame_fim": 221
+ },
+ {
+  "texto": "quebrar",
+  "frame_inicio": 222,
+  "frame_fim": 229
+ },
+ {
+  "texto": "vários",
+  "frame_inicio": 230,
+  "frame_fim": 242
+ },
+ {
+  "texto": "ossos.",
+  "frame_inicio": 243,
+  "frame_fim": 266
+ },
+ {
+  "texto": "Porém,",
+  "frame_inicio": 267,
+  "frame_fim": 276
+ },
+ {
+  "texto": "o",
+  "frame_inicio": 277,
+  "frame_fim": 279
+ },
+ {
+  "texto": "homem",
+  "frame_inicio": 279,
+  "frame_fim": 282
+ },
+ {
+  "texto": "sobreviveu.",
+  "frame_inicio": 283,
+  "frame_fim": 306
+ },
+ {
+  "texto": "E",
+  "frame_inicio": 307,
+  "frame_fim": 309
+ },
+ {
+  "texto": "depois",
+  "frame_inicio": 308,
+  "frame_fim": 316
+ },
+ {
+  "texto": "que",
+  "frame_inicio": 317,
+  "frame_fim": 322
+ },
+ {
+  "texto": "ele",
+  "frame_inicio": 323,
+  "frame_fim": 325
+ },
+ {
+  "texto": "acordou",
+  "frame_inicio": 326,
+  "frame_fim": 337
+ },
+ {
+  "texto": "no",
+  "frame_inicio": 338,
+  "frame_fim": 342
+ },
+ {
+  "texto": "hospital,",
+  "frame_inicio": 343,
+  "frame_fim": 353
+ },
+ {
+  "texto": "ele",
+  "frame_inicio": 354,
+  "frame_fim": 362
+ },
+ {
+  "texto": "não",
+  "frame_inicio": 363,
+  "frame_fim": 366
+ },
+ {
+  "texto": "se",
+  "frame_inicio": 367,
+  "frame_fim": 370
+ },
+ {
+  "texto": "lembrava",
+  "frame_inicio": 371,
+  "frame_fim": 381
+ },
+ {
+  "texto": "de",
+  "frame_inicio": 382,
+  "frame_fim": 384
+ },
+ {
+  "texto": "nada.",
+  "frame_inicio": 385,
+  "frame_fim": 397
+ },
+ {
+  "texto": "Aquele",
+  "frame_inicio": 398,
+  "frame_fim": 402
+ },
+ {
+  "texto": "homem",
+  "frame_inicio": 403,
+  "frame_fim": 409
+ },
+ {
+  "texto": "jurou",
+  "frame_inicio": 410,
+  "frame_fim": 418
+ },
+ {
+  "texto": "que",
+  "frame_inicio": 419,
+  "frame_fim": 423
+ },
+ {
+  "texto": "estava",
+  "frame_inicio": 424,
+  "frame_fim": 429
+ },
+ {
+  "texto": "tentando",
+  "frame_inicio": 430,
+  "frame_fim": 442
+ },
+ {
+  "texto": "salvar",
+  "frame_inicio": 443,
+  "frame_fim": 451
+ },
+ {
+  "texto": "o",
+  "frame_inicio": 452,
+  "frame_fim": 456
+ },
+ {
+  "texto": "seu",
+  "frame_inicio": 457,
+  "frame_fim": 459
+ },
+ {
+  "texto": "melhor",
+  "frame_inicio": 460,
+  "frame_fim": 465
+ },
+ {
+  "texto": "amigo.",
+  "frame_inicio": 466,
+  "frame_fim": 483
+ },
+ {
+  "texto": "Mas",
+  "frame_inicio": 484,
+  "frame_fim": 486
+ },
+ {
+  "texto": "ninguém",
+  "frame_inicio": 487,
+  "frame_fim": 492
+ },
+ {
+  "texto": "acreditou",
+  "frame_inicio": 493,
+  "frame_fim": 508
+ },
+ {
+  "texto": "nele.",
+  "frame_inicio": 509,
+  "frame_fim": 522
+ },
+ {
+  "texto": "Ele",
+  "frame_inicio": 523,
+  "frame_fim": 526
+ },
+ {
+  "texto": "foi",
+  "frame_inicio": 527,
+  "frame_fim": 531
+ },
+ {
+  "texto": "condenado",
+  "frame_inicio": 532,
+  "frame_fim": 546
+ },
+ {
+  "texto": "à",
+  "frame_inicio": 547,
+  "frame_fim": 549
+ },
+ {
+  "texto": "prisão",
+  "frame_inicio": 550,
+  "frame_fim": 556
+ },
+ {
+  "texto": "por",
+  "frame_inicio": 557,
+  "frame_fim": 562
+ },
+ {
+  "texto": "trinta",
+  "frame_inicio": 563,
+  "frame_fim": 572
+ },
+ {
+  "texto": "anos.",
+  "frame_inicio": 573,
+  "frame_fim": 594
+ },
+ {
+  "texto": "Seis",
+  "frame_inicio": 595,
+  "frame_fim": 601
+ },
+ {
+  "texto": "anos",
+  "frame_inicio": 602,
+  "frame_fim": 606
+ },
+ {
+  "texto": "depois,",
+  "frame_inicio": 607,
+  "frame_fim": 625
+ },
+ {
+  "texto": "outro",
+  "frame_inicio": 626,
+  "frame_fim": 631
+ },
+ {
+  "texto": "grupo",
+  "frame_inicio": 632,
+  "frame_fim": 637
+ },
+ {
+  "texto": "de",
+  "frame_inicio": 638,
+  "frame_fim": 642
+ },
+ {
+  "texto": "escaladores",
+  "frame_inicio": 643,
+  "frame_fim": 652
+ },
+ {
+  "texto": "foi",
+  "frame_inicio": 653,
+  "frame_fim": 659
+ },
+ {
+  "texto": "ao",
+  "frame_inicio": 660,
+  "frame_fim": 663
+ },
+ {
+  "texto": "mesmo",
+  "frame_inicio": 664,
+  "frame_fim": 669
+ },
+ {
+  "texto": "local",
+  "frame_inicio": 670,
+  "frame_fim": 679
+ },
+ {
+  "texto": "e",
+  "frame_inicio": 680,
+  "frame_fim": 688
+ },
+ {
+  "texto": "viu",
+  "frame_inicio": 689,
+  "frame_fim": 693
+ },
+ {
+  "texto": "uma",
+  "frame_inicio": 694,
+  "frame_fim": 698
+ },
+ {
+  "texto": "câmera",
+  "frame_inicio": 699,
+  "frame_fim": 705
+ },
+ {
+  "texto": "presa",
+  "frame_inicio": 706,
+  "frame_fim": 722
+ },
+ {
+  "texto": "entre",
+  "frame_inicio": 723,
+  "frame_fim": 729
+ },
+ {
+  "texto": "as",
+  "frame_inicio": 730,
+  "frame_fim": 735
+ },
+ {
+  "texto": "pedras.",
+  "frame_inicio": 736,
+  "frame_fim": 753
+ },
+ {
+  "texto": "Quando",
+  "frame_inicio": 754,
+  "frame_fim": 757
+ },
+ {
+  "texto": "os",
+  "frame_inicio": 758,
+  "frame_fim": 761
+ },
+ {
+  "texto": "investigadores",
+  "frame_inicio": 762,
+  "frame_fim": 778
+ },
+ {
+  "texto": "foram",
+  "frame_inicio": 779,
+  "frame_fim": 788
+ },
+ {
+  "texto": "olhar",
+  "frame_inicio": 789,
+  "frame_fim": 797
+ },
+ {
+  "texto": "a",
+  "frame_inicio": 798,
+  "frame_fim": 801
+ },
+ {
+  "texto": "gravação",
+  "frame_inicio": 802,
+  "frame_fim": 812
+ },
+ {
+  "texto": "da",
+  "frame_inicio": 813,
+  "frame_fim": 816
+ },
+ {
+  "texto": "câmera,",
+  "frame_inicio": 817,
+  "frame_fim": 834
+ },
+ {
+  "texto": "eles",
+  "frame_inicio": 835,
+  "frame_fim": 837
+ },
+ {
+  "texto": "entraram",
+  "frame_inicio": 836,
+  "frame_fim": 846
+ },
+ {
+  "texto": "em",
+  "frame_inicio": 847,
+  "frame_fim": 850
+ },
+ {
+  "texto": "choque.",
+  "frame_inicio": 851,
+  "frame_fim": 861
+ },
+ {
+  "texto": "Uma",
+  "frame_inicio": 862,
+  "frame_fim": 868
+ },
+ {
+  "texto": "pedra",
+  "frame_inicio": 869,
+  "frame_fim": 877
+ },
+ {
+  "texto": "enorme",
+  "frame_inicio": 878,
+  "frame_fim": 886
+ },
+ {
+  "texto": "vinha",
+  "frame_inicio": 887,
+  "frame_fim": 896
+ },
+ {
+  "texto": "na",
+  "frame_inicio": 897,
+  "frame_fim": 899
+ },
+ {
+  "texto": "direção",
+  "frame_inicio": 900,
+  "frame_fim": 909
+ },
+ {
+  "texto": "dos",
+  "frame_inicio": 910,
+  "frame_fim": 913
+ },
+ {
+  "texto": "dois",
+  "frame_inicio": 914,
+  "frame_fim": 920
+ },
+ {
+  "texto": "amigos.",
+  "frame_inicio": 921,
+  "frame_fim": 945
+ },
+ {
+  "texto": "Se",
+  "frame_inicio": 946,
+  "frame_fim": 948
+ },
+ {
+  "texto": "ele",
+  "frame_inicio": 949,
+  "frame_fim": 951
+ },
+ {
+  "texto": "não",
+  "frame_inicio": 952,
+  "frame_fim": 955
+ },
+ {
+  "texto": "tivesse",
+  "frame_inicio": 956,
+  "frame_fim": 962
+ },
+ {
+  "texto": "cortado",
+  "frame_inicio": 963,
+  "frame_fim": 976
+ },
+ {
+  "texto": "a",
+  "frame_inicio": 977,
+  "frame_fim": 979
+ },
+ {
+  "texto": "corda,",
+  "frame_inicio": 979,
+  "frame_fim": 993
+ },
+ {
+  "texto": "a",
+  "frame_inicio": 994,
+  "frame_fim": 996
+ },
+ {
+  "texto": "pedra",
+  "frame_inicio": 994,
+  "frame_fim": 999
+ },
+ {
+  "texto": "ia",
+  "frame_inicio": 1000,
+  "frame_fim": 1003
+ },
+ {
+  "texto": "derrubar",
+  "frame_inicio": 1004,
+  "frame_fim": 1015
+ },
+ {
+  "texto": "os",
+  "frame_inicio": 1016,
+  "frame_fim": 1020
+ },
+ {
+  "texto": "dois",
+  "frame_inicio": 1021,
+  "frame_fim": 1027
+ },
+ {
+  "texto": "em",
+  "frame_inicio": 1028,
+  "frame_fim": 1032
+ },
+ {
+  "texto": "direção",
+  "frame_inicio": 1033,
+  "frame_fim": 1042
+ },
+ {
+  "texto": "à",
+  "frame_inicio": 1043,
+  "frame_fim": 1046
+ },
+ {
+  "texto": "morte.",
+  "frame_inicio": 1047,
+  "frame_fim": 1065
+ }
+]

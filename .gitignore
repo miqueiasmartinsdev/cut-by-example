@@ -1,0 +1,9 @@
+node_modules/
+out/
+cbe-work/
+__pycache__/
+*.mp4
+*.mov
+*.wav
+public/narracao.mp3
+public/musica*.mp3

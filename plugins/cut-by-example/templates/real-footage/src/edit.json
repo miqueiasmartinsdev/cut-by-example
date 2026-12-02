@@ -1,0 +1,14 @@
+{
+  "fps": 30, "width": 1080, "height": 1920,
+  "footage": "footage.mp4",
+  "music": null,
+  "sfx": null,
+  "scenes": [
+    {"from": 0, "to": 2.4, "type": "title", "theme": "dark", "props": {"lines": ["Business is", "very simple"], "underline": "very simple"}},
+    {"from": 2.4, "to": 5.0, "type": "list", "theme": "dark", "props": {"title": "Only three things", "items": ["Traffic", "Funnels", "Offers"], "accentIndex": 2}},
+    {"from": 5.0, "to": 7.0, "type": "aroll", "props": {"zoom": 1.12}},
+    {"from": 7.0, "to": 9.6, "type": "users", "theme": "light", "props": {"title": "You need customers", "rows": 7, "cols": 7, "highlight": 9}},
+    {"from": 9.6, "to": 12.0, "type": "number", "theme": "dark", "props": {"title": "Revenue in 2 weeks", "from": 0, "to": 250000, "prefix": "$"}},
+    {"from": 12.0, "to": 14.0, "type": "cta", "theme": "dark", "props": {"lines": ["Comment", "\"OFFER\""], "sub": "and I'll send you the guide"}}
+  ]
+}

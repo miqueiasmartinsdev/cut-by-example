@@ -1,0 +1,12 @@
+{
+  "mode": "story-3d",
+  "canvas": {"width": 1080, "height": 1920, "fps": 30},
+  "palette": {"urano_white": "#f4f4f6", "urano_black": "#111113", "urano_blue": "#1f6dff", "urano_cyan": "#28d4ff", "caption": "#ffffff", "caption_stroke": "#0f0e10"},
+  "fonts": {"caption": "Arial Rounded MT Bold"},
+  "radius_px": 14,
+  "rhythm": {"shot_s": [1, 4], "actions_on_words": true},
+  "captions": {"mode": "word", "y": 0.8, "case": "as-spoken"},
+  "music": {"volume": 0.11, "loop_useful_part": true},
+  "narrator": {"name": "UranoBlox", "pose": "seated in armchair drinking tea"},
+  "scene_types": ["narrator-armchair", "hook-closeup", "high-angle", "tracking-fall", "aftermath", "institution", "time-jump", "clue-insert", "found-footage", "what-if", "ending-narrator"]
+}
