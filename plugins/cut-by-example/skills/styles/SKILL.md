@@ -10,5 +10,5 @@ description: List the Cut by Example style packs available or installed and expl
 2. Explain usage, in the user's language:
    - Install: `/plugin marketplace add miqueiasmartinsdev/cut-by-example` then `/plugin install <style>@cut-by-example`
      (the engine is installed automatically as a dependency).
-   - Use: type `/<style>` (or `/<style>:<style>`) and attach or point to the video/narration.
+   - Use: use the installed skill as `/<plugin>:<skill>`, for example `/kallaway:edit ./video.mp4`. Point it to the video or narration.
    - Create your own: `/cut-by-example:learn <folder with reference videos> <name>`.

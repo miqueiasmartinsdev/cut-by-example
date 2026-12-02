@@ -5,8 +5,8 @@ A style pack is a small Claude Code plugin that depends on the `cut-by-example` 
 ```
 <pack-name>/
   .claude-plugin/plugin.json      name, version, description, author, license, "dependencies": ["cut-by-example"]
-  skills/<pack-name>/
-    SKILL.md                      frontmatter (name, description) + how to apply the style; user runs /<pack-name>
+  skills/<skill-name>/
+    SKILL.md                      frontmatter (name, description) + how to apply the style; user runs /<pack-name>:<skill-name>
     style.md                      fundamentals: layout, text, colour, background, shapes, rhythm, motion, sound, psychology
     scenes.md                     the scene table: Type | Design | Animation | When & why  (+ rare scenes)
     style.json                    machine-readable tokens (see below)

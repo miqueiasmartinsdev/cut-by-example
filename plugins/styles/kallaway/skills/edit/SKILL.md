@@ -1,6 +1,6 @@
 ---
-name: kallaway
-description: Edit a talking-head video in a style inspired by Kallaway's educational short-form edits (cinematic text up top, animated explainer in the centre, masked speaker at the bottom, red accent, a new visual every 0.5-1 s). Use when the user runs /kallaway or asks for "estilo Kallaway" / "Kallaway style" on their footage.
+name: edit
+description: Edit a talking-head video in a style inspired by Kallaway's educational short-form edits (cinematic text up top, animated explainer in the centre, masked speaker at the bottom, red accent, a new visual every 0.5-1 s). Use when the user runs /kallaway:edit or asks for "estilo Kallaway" / "Kallaway style" on their footage.
 argument-hint: <raw video>
 ---
 

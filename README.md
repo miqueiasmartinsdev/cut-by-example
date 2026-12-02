@@ -48,24 +48,34 @@ A style pack records the visual rules and a table of scene types, including what
 
 ## Get started
 
-Run these commands **inside Claude Code** to add the marketplace and install the Kallaway-inspired pack. Installing a pack also installs the core plugin as a dependency.
+### Windows quick setup
 
-```text
-/plugin marketplace add miqueiasmartinsdev/cut-by-example
-/plugin install kallaway@cut-by-example
+With Claude Code 2.1.292 or later installed, run this in **PowerShell**:
+
+```powershell
+& ([scriptblock]::Create((Invoke-RestMethod 'https://raw.githubusercontent.com/miqueiasmartinsdev/cut-by-example/main/scripts/setup-windows.ps1')))
 ```
 
-Try the pack with your own footage:
+The [setup script](scripts/setup-windows.ps1) uses WinGet for missing Python, Node.js and FFmpeg tools, installs the Python libraries, and adds the marketplace and the Kallaway pack. The pack brings in the core engine automatically.
+
+Open Claude Code from the same PowerShell session by running `claude`. Then edit your footage:
 
 ```text
-/kallaway:kallaway ./footage/raw-video.mp4
+/kallaway:edit ./footage/raw-video.mp4
 ```
 
-**Local requirements:** [FFmpeg](https://ffmpeg.org/), Python 3 and Node.js 18 or later. Install the Python packages below. Include `faster-whisper` when the workflow needs to transcribe audio.
+### Manual setup
+
+If you already have [FFmpeg](https://ffmpeg.org/), Python 3.9+ and Node.js 18+, install the Python libraries in your terminal:
 
 ```sh
-python -m pip install pillow numpy
-python -m pip install faster-whisper
+python -m pip install pillow numpy faster-whisper
+```
+
+Then run this inside Claude Code 2.1.275 or later:
+
+```text
+/plugin install kallaway --marketplace miqueiasmartinsdev/cut-by-example
 ```
 
 ### Create your own style
@@ -83,7 +93,7 @@ Review the style pack in `./cbe-styles/my-style/`. To try it locally, launch Cla
 
 | Pack | Designed for | Install in Claude Code |
 | --- | --- | --- |
-| [Kallaway](plugins/styles/kallaway/skills/kallaway/style.md) | Educational shorts inspired by Kallaway's approach, with headline text, animations and presenter footage | `/plugin install kallaway@cut-by-example` |
+| [Kallaway](plugins/styles/kallaway/skills/edit/style.md) | Educational shorts inspired by Kallaway's approach, with headline text, animations and presenter footage | `/plugin install kallaway@cut-by-example` |
 | [UranoBlox Stories](plugins/styles/uranoblox-stories/skills/uranoblox-stories/style.md) | Narrated 3D story shorts with stylized characters, built with Remotion and three.js | `/plugin install uranoblox-stories@cut-by-example` |
 
 ### Core commands
@@ -107,13 +117,14 @@ The [Claude.ai exporter](plugins/cut-by-example/scripts/cbe_export_claudeai.py) 
 | [`templates/real-footage/`](plugins/cut-by-example/templates/real-footage/) · [`templates/story-3d/`](plugins/cut-by-example/templates/story-3d/) | Remotion templates for recorded footage and animated stories |
 | [`plugins/styles/`](plugins/styles/) | Installable style packs |
 | [`docs/brand/`](docs/brand/) | Creator wordmark, project icon and cover |
+| [`scripts/setup-windows.ps1`](scripts/setup-windows.ps1) | Windows setup for the Kallaway pack and local dependencies |
 
 ## Português
 
 **Mostre o estilo. Edite o próximo.** O Cut by Example transforma uma pasta de vídeos de referência em um pacote de estilo reutilizável. Para editar um vídeo novo, o Claude usa esse pacote para montar um plano frase a frase, apresentar prévias e renderizar o MP4 com o Remotion depois da sua revisão.
 
-1. [Adicione o marketplace](#get-started) e instale um dos [pacotes de estilo](#style-library).
-2. Rode `/kallaway:kallaway ./videos/meu-video.mp4` com a sua gravação.
+1. Execute a [instalação rápida no PowerShell](#windows-quick-setup) e abra o Claude Code com `claude`.
+2. Rode `/kallaway:edit ./videos/meu-video.mp4` com a sua gravação.
 3. Para criar um estilo, use `/cut-by-example:learn ./referencias meu-estilo` e revise a pasta `./cbe-styles/meu-estilo/`.
 
 O fluxo local usa FFmpeg, Python e Node.js. O [guia de contribuição](CONTRIBUTING.md) explica como publicar seu estilo com materiais próprios ou que você pode redistribuir.
