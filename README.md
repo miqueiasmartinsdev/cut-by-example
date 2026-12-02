@@ -1,5 +1,14 @@
 <p align="center">
-  <img src="docs/brand/icon.png" width="128" height="128" alt="Cut by Example logo: a cream film strip split diagonally on a red tile">
+  <a href="https://github.com/miqueiasmartinsdev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/miqueiasmartinsdev-light.svg">
+      <img src="docs/brand/miqueiasmartinsdev.svg" width="304" alt="MIQUEIASMARTINSDEV">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <img src="docs/brand/icon.png" width="128" height="128" alt="Cut by Example logo: a cream play symbol framed by two crop corners on a red tile">
 </p>
 
 <h1 align="center">Cut by Example</h1>
@@ -95,7 +104,7 @@ The [Claude.ai exporter](plugins/cut-by-example/scripts/cbe_export_claudeai.py) 
 | [`plugins/cut-by-example/`](plugins/cut-by-example/) | Claude Code skills, Python analysis scripts and style-pack specifications |
 | [`templates/real-footage/`](plugins/cut-by-example/templates/real-footage/) · [`templates/story-3d/`](plugins/cut-by-example/templates/story-3d/) | Remotion templates for recorded footage and animated stories |
 | [`plugins/styles/`](plugins/styles/) | Installable style packs |
-| [`docs/brand/`](docs/brand/) | Logo and project cover |
+| [`docs/brand/`](docs/brand/) | Creator wordmark, project icon and cover |
 
 ## Português
 
