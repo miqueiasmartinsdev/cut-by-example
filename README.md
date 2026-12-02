@@ -33,7 +33,9 @@
 </p>
 
 <p align="center">
-  <img src="docs/brand/cover.png" width="100%" alt="Technical illustration of a reference frame, editing timeline and output, with the three steps from study to render">
+  <img src="docs/brand/cover.png" width="100%" alt="Cut by Example above a row of short-form video reference frames, with the largest frame in the center">
+  <br>
+  <sub>Editing reference frames from Kallaway.</sub>
 </p>
 
 ## How it works
