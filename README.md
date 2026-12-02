@@ -1,110 +1,112 @@
-# Cut by Example
+<p align="center">
+  <img src="docs/brand/icon.png" width="128" height="128" alt="Cut by Example logo: a cream film strip split diagonally on a red tile">
+</p>
 
-**Mostre o estilo. Edite o próximo.** · *Show the style. Edit the next one.*
+<h1 align="center">Cut by Example</h1>
 
-A Claude Code plugin that learns how reference videos are edited and applies those patterns to your footage.
+<p align="center">
+  <strong>Show the style. Edit the next one.</strong><br>
+  A Claude Code plugin that studies how reference videos are edited and applies those patterns to your footage.
+</p>
 
-[Português](#português) · [English](#english)
+<p align="center">
+  <a href="#get-started"><img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude_Code-plugin-211d1d?style=flat-square"></a>
+  <a href="https://www.remotion.dev/"><img alt="Rendered with Remotion" src="https://img.shields.io/badge/rendering-Remotion-e4142d?style=flat-square"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-211d1d?style=flat-square"></a>
+</p>
 
----
+<p align="center">
+  <a href="#get-started"><strong>Install</strong></a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#style-library">Style library</a> ·
+  <a href="CONTRIBUTING.md">Contribute</a> ·
+  <a href="#português">Português</a>
+</p>
+
+<p align="center">
+  <img src="docs/brand/cover.png" width="100%" alt="Cut by Example workflow: study references, plan the edit, and render the video">
+</p>
+
+## How it works
+
+| Study the references | Plan the edit | Preview and render |
+| --- | --- | --- |
+| Start with a local folder of 5–20 videos. The plugin detects cuts, extracts frames, builds contact sheets and measures rhythm, color and audio. Claude uses the evidence to write a reusable style pack. | Give Claude new footage, a script or a narration. It drafts an edit plan beat by beat, with visuals, animations and sound cues. Review and adjust the plan before rendering. | Claude builds a Remotion project, generates still previews and adds captions and sound design. Once you approve the previews, it can render the final MP4. |
+
+A style pack records the visual rules and a table of scene types, including what each scene looks like, how it moves and when to use it. You can edit the pack and use it again with another video.
+
+## Get started
+
+Run these commands **inside Claude Code** to add the marketplace and install the Kallaway-inspired pack. Installing a pack also installs the core plugin as a dependency.
+
+```text
+/plugin marketplace add miqueiasmartinsdev/cut-by-example
+/plugin install kallaway@cut-by-example
+```
+
+Try the pack with your own footage:
+
+```text
+/kallaway:kallaway ./footage/raw-video.mp4
+```
+
+**Local requirements:** [FFmpeg](https://ffmpeg.org/), Python 3 and Node.js 18 or later. Install the Python packages below. Include `faster-whisper` when the workflow needs to transcribe audio.
+
+```sh
+python -m pip install pillow numpy
+python -m pip install faster-whisper
+```
+
+### Create your own style
+
+Install the core plugin directly if you want to start with your own reference library.
+
+```text
+/plugin install cut-by-example@cut-by-example
+/cut-by-example:learn ./references my-style
+```
+
+Review the style pack in `./cbe-styles/my-style/`. To try it locally, launch Claude Code from your shell with `claude --plugin-dir ./cbe-styles/my-style`. Use `/cut-by-example:publish` to validate a pack and prepare it for submission to the library. See the [contribution guide](CONTRIBUTING.md) for the asset and licensing rules.
+
+## Style library
+
+| Pack | Designed for | Install in Claude Code |
+| --- | --- | --- |
+| [Kallaway](plugins/styles/kallaway/skills/kallaway/style.md) | Educational shorts inspired by Kallaway's approach, with headline text, animations and presenter footage | `/plugin install kallaway@cut-by-example` |
+| [UranoBlox Stories](plugins/styles/uranoblox-stories/skills/uranoblox-stories/style.md) | Narrated 3D story shorts with stylized characters, built with Remotion and three.js | `/plugin install uranoblox-stories@cut-by-example` |
+
+### Core commands
+
+| Command | What it does |
+| --- | --- |
+| `/cut-by-example:learn` | Studies reference videos and writes a reusable style pack. |
+| `/cut-by-example:plan` | Drafts a beat-by-beat plan in Markdown, JSON and editable HTML. |
+| `/cut-by-example:edit` | Builds the Remotion project, previews and final render. |
+| `/cut-by-example:styles` | Lists available style packs and installation commands. |
+| `/cut-by-example:publish` | Validates a style pack and prepares it for contribution. |
+
+The [Claude.ai exporter](plugins/cut-by-example/scripts/cbe_export_claudeai.py) packages a style as a ZIP for study and planning in chat. Rendering runs locally through the Claude Code workflow.
+
+## Inside the repository
+
+| Location | Contents |
+| --- | --- |
+| [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) | Marketplace catalog for the core plugin and style packs |
+| [`plugins/cut-by-example/`](plugins/cut-by-example/) | Claude Code skills, Python analysis scripts and style-pack specifications |
+| [`templates/real-footage/`](plugins/cut-by-example/templates/real-footage/) · [`templates/story-3d/`](plugins/cut-by-example/templates/story-3d/) | Remotion templates for recorded footage and animated stories |
+| [`plugins/styles/`](plugins/styles/) | Installable style packs |
+| [`docs/brand/`](docs/brand/) | Logo and project cover |
 
 ## Português
 
-### O que é
-O Cut by Example ensina o Claude a editar no estilo de alguém que você admira:
-1. Você dá de 10 a 20 vídeos de referência (numa pasta do seu computador).
-2. O Claude extrai os cortes e os quadros, monta folhas de contato, transcreve, mede ritmo, cores e áudio,
-   e escreve um **pacote de estilo**: fundamentos + tabela de tipos de cena (*tipo | design | animação | quando usar e por quê*).
-3. Quando você sobe um vídeo novo, ele monta um **plano frase a frase**, você ajusta, ele mostra **prévias**,
-   renderiza no Remotion e faz o **design de som**.
+**Mostre o estilo. Edite o próximo.** O Cut by Example transforma uma pasta de vídeos de referência em um pacote de estilo reutilizável. Para editar um vídeo novo, o Claude usa esse pacote para montar um plano frase a frase, apresentar prévias e renderizar o MP4 com o Remotion depois da sua revisão.
 
-E existe uma **biblioteca de estilos**: qualquer pessoa pode publicar um pacote. Quem instala usa com um comando, como `/kallaway`.
+1. [Adicione o marketplace](#get-started) e instale um dos [pacotes de estilo](#style-library).
+2. Rode `/kallaway:kallaway ./videos/meu-video.mp4` com a sua gravação.
+3. Para criar um estilo, use `/cut-by-example:learn ./referencias meu-estilo` e revise a pasta `./cbe-styles/meu-estilo/`.
 
-### Instalar
-No Claude Code:
-```
-/plugin marketplace add miqueiasmartinsdev/cut-by-example
-/plugin install kallaway@cut-by-example
-```
-O motor (`cut-by-example`) é instalado junto, como dependência.
+O fluxo local usa FFmpeg, Python e Node.js. O [guia de contribuição](CONTRIBUTING.md) explica como publicar seu estilo com materiais próprios ou que você pode redistribuir.
 
-Requisitos para editar: [ffmpeg](https://ffmpeg.org), Python 3 com `pillow` e `numpy`, Node.js 18+.
-Para transcrição: `pip install faster-whisper`.
+## License
 
-### Usar um estilo
-```
-/kallaway  C:\videos\meu-video-bruto.mp4
-```
-(se o nome conflitar com outro comando, use `/kallaway:kallaway`). O Claude transcreve, cria o plano, espera sua aprovação,
-mostra as prévias e entrega o MP4.
-
-### Criar o seu estilo
-```
-/cut-by-example:learn  C:\referencias\meu-criador  meu-estilo
-```
-Revise o pacote em `./cbe-styles/meu-estilo/` (suas correções são a parte mais valiosa) e teste com
-`claude --plugin-dir ./cbe-styles/meu-estilo`. Para compartilhar: `/cut-by-example:publish`.
-
-### Comandos do motor
-| Comando | O que faz |
-|---|---|
-| `/cut-by-example:learn` | Estuda os vídeos de referência e gera o pacote de estilo |
-| `/cut-by-example:plan` | Cria o plano de edição frase a frase (Markdown + página editável com botão "Copy plan") |
-| `/cut-by-example:edit` | Monta o projeto Remotion, prévias, som e render final |
-| `/cut-by-example:publish` | Valida e prepara o envio do seu estilo para a biblioteca |
-| `/cut-by-example:styles` | Lista os estilos e explica como instalar |
-
-### Estilos incluídos
-- **kallaway**: inspirado nos vídeos educativos do Kallaway: texto cinematográfico em cima, animação no centro, apresentador embaixo, acento vermelho.
-- **uranoblox-stories**: histórias 3D estilo Roblox narradas pelo UranoBlox na poltrona, tomando chá.
-
-### Claude.ai
-Os pacotes podem ser exportados como skill para o Claude.ai (`scripts/cbe_export_claudeai.py`). No chat eles ajudam a
-estudar e planejar; renderizar exige o Claude Code.
-
-### Regras da biblioteca
-Nada de vídeos, prints ou logos de outros criadores nos pacotes: só análise e materiais recriados.
-Um pacote com nome de pessoa descreve um estilo "inspirado em" e não fala em nome dela. Veja [CONTRIBUTING.md](CONTRIBUTING.md).
-
----
-
-## English
-
-### What it is
-Cut by Example teaches Claude to edit like a creator you admire:
-1. Give it 10–20 reference videos (a local folder).
-2. Claude detects cuts, extracts keyframes, builds contact sheets, transcribes, measures rhythm, colour and audio, and writes
-   a **style pack**: fundamentals + a scene table (*type | design | animation | when & why*).
-3. For a new video it drafts a **line-by-line plan**, you refine it, it shows **previews**, renders with Remotion and does the **sound design**.
-
-There is a **style library**: anyone can publish a pack; anyone can install it and use it with one command, e.g. `/kallaway`.
-
-### Install
-```
-/plugin marketplace add miqueiasmartinsdev/cut-by-example
-/plugin install kallaway@cut-by-example
-```
-The engine (`cut-by-example`) is installed automatically as a dependency.
-Requirements: ffmpeg, Python 3 (`pillow`, `numpy`; `faster-whisper` for transcripts), Node.js 18+.
-
-### Use a style
-`/kallaway path/to/raw-video.mp4` (or `/kallaway:kallaway` if the short name is taken).
-
-### Create your own style
-`/cut-by-example:learn path/to/references my-style` → review `./cbe-styles/my-style/` → test with
-`claude --plugin-dir ./cbe-styles/my-style` → share with `/cut-by-example:publish`.
-
-### Repository layout
-```
-.claude-plugin/marketplace.json        the library catalog
-plugins/cut-by-example/                the engine
-  skills/{learn,plan,edit,publish,styles}
-  scripts/                             cbe_study, cbe_scenes, cbe_sheet, cbe_transcribe, cbe_measure,
-                                       cbe_plan, cbe_sfx, cbe_validate_pack, cbe_export_claudeai
-  reference/                           scene-table method, style-pack format, quality rules
-  templates/real-footage               Remotion template for talking-head / real footage edits
-  templates/story-3d                   Remotion + three.js template for 3D story shorts (worked example "A Corda")
-plugins/styles/<name>/                 community style packs
-```
-
-License: MIT.
+[MIT](LICENSE)
